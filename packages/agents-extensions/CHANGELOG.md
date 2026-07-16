@@ -1,5 +1,14 @@
 # @openai/agents-extensions
 
+## 0.13.5
+
+### Patch Changes
+
+- 2437c35: feat: add AI SDK provider-executed tool search support (#1479)
+- Updated dependencies [2437c35]
+- Updated dependencies [f1ae0b4]
+  - @openai/agents-core@0.13.5
+
 ## 0.13.4
 
 ### Patch Changes
